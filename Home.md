@@ -1,5 +1,11 @@
 Welcome to the rn-research-for-dev wiki!
 
+Create new Project React Native
+
+```.sh
+$ npx react-native@latest init NameOfProject
+```
+
 Prepare install dependency untuk React Navigation
 
 ```.sh
